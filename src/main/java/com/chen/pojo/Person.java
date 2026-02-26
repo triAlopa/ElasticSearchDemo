@@ -8,6 +8,7 @@ import java.io.Serial;
 import java.io.Serializable;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
+import lombok.Getter;
 import lombok.experimental.Accessors;
 
 /**
@@ -19,9 +20,6 @@ import lombok.experimental.Accessors;
  * @since 2026-02-25
  */
 @Data
-@EqualsAndHashCode(callSuper = false)
-@Accessors(chain = true)
-@TableName("person")
 public class Person implements Serializable {
 
     @Serial
